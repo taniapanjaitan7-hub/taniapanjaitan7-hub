@@ -1,90 +1,34 @@
-# Hi, I'm Tania Mutiara Panjaitan 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f7df3,100:9bc2ff&height=200&section=header&text=Tania%20Mutiara%20Panjaitan&fontSize=42&fontColor=ffffff" width="100%" alt="Banner Tania Mutiara Panjaitan" />
+</p>
 
-🎓 **Informatics Student**  
-💻 Interested in **Web Development & Software Development**  
-🌱 Currently learning **Laravel, PHP, Database, Git, and GitHub**  
-🚀 Currently developing several academic and personal projects
+<h3 align="center">Web Developer (Laravel & ReactJS)</h3>
+<p align="center">Final-year Computer Technology student at Institut Teknologi Del<br>Seeking an internship or entry-level Web Developer role</p>
 
----
-
-## 👩‍💻 About Me
-
-I'm an Informatics student who is interested in web development and information systems.
-
-I enjoy learning how to build applications, manage databases, design user interfaces, and develop useful digital solutions.
-
-Currently, I am improving my skills in Laravel, PHP, HTML, CSS, JavaScript, databases, Git, and GitHub.
+<p align="center">
+  <a href="https://taniapanjaitan7-hub.github.io/portofolio/"><img src="https://img.shields.io/badge/Portfolio-4f7df3?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/tania-mutiara-panjaitan-9a6273392/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:taniapanjaitan7@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming & Web Development
-
-- PHP
-- HTML
-- CSS
-- JavaScript
-- Laravel
-
-### Database
-
-- SQLite
-- MySQL
-
-### Tools
-
-- Git
-- GitHub
-- Visual Studio Code
-- XAMPP
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,react,js,html,css,python,flutter,mysql,sqlite,git,github,vscode,docker,raspberrypi,arduino,pytorch,kafka&perline=9" alt="Tech stack" />
+</p>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### 🧺 Tania Mutiara Laundry
+| Project | Description | Tech |
+|---|---|---|
+| 🧺 [Tania Mutiara Laundry](https://github.com/taniapanjaitan7-hub/loundry-) | Laundry management system | Laravel, SQLite |
+| 🌾 [Agricultural Scheduling](https://github.com/taniapanjaitan7-hub/PA1-Sistem-Penjadwalan-Pertanian) | Team project, rebuilt individually | Laravel, PHP |
+| 🛍️ [Lumina Store](https://github.com/taniapanjaitan7-hub/lumina-store) | E-commerce with admin dashboard | React, Vite |
+| 🌿 IoT Hydroponic (team) | My role: web dashboard | Flutter Web |
+| 🥬 Pak Choy Classification (team) | My role: web dashboard | Web, SQLite |
 
-A web-based laundry management information system developed using Laravel.
-
-### Main Features
-
-- 👥 Customer Management
-- 🧼 Laundry Service Management
-- 🧾 Transaction Management
-- 💳 Payment Management
-- 🔄 Laundry Status Tracking
-- 📊 Reports
-- 🖨️ Printable Transaction Information
-
-### Technologies Used
-
-`Laravel` `PHP` `HTML` `CSS` `JavaScript` `SQLite` `Git` `GitHub`
-
----
-
-## 📚 Currently Learning
-
-- Laravel Web Development
-- PHP
-- Database Management
-- Git & GitHub
-- UI/UX for Web Applications
-- Software Development
-
----
-
-## 🎯 My Goals
-
-I want to continue improving my programming and software development skills by building real-world projects and expanding my portfolio.
-
----
-
-## 📫 Connect With Me
-
-💼 **LinkedIn:** Tania Mutiara Panjaitan  
-📧 **Email:** taniapanjaitan7@gmail.com  
-
----
-
-⭐ Thank you for visiting my GitHub profile!
+<p align="center">⭐ Thank you for visiting my profile!</p>
