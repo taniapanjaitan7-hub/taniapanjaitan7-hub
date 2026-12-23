@@ -13,6 +13,26 @@
 
 ---
 
+## 👩‍💻 whoami
+
+```php
+<?php
+
+class Tania extends WebDeveloper
+{
+    public string $study  = 'D3 Computer Technology, Institut Teknologi Del';
+    public array  $stack  = ['Laravel', 'PHP', 'ReactJS'];
+    public array  $builds = ['Laundry System', 'Farm Scheduler', 'Lumina Store'];
+
+    public function lookingFor(): string
+    {
+        return 'Internship or entry-level Web Developer role';
+    }
+}
+```
+
+---
+
 ## 🛠️ Tech Stack
 
 <p align="center">
@@ -28,7 +48,32 @@
 | 🧺 [Tania Mutiara Laundry](https://github.com/taniapanjaitan7-hub/loundry-) | Laundry management system | Laravel, SQLite |
 | 🌾 [Agricultural Scheduling](https://github.com/taniapanjaitan7-hub/PA1-Sistem-Penjadwalan-Pertanian) | Team project, rebuilt individually | Laravel, PHP |
 | 🛍️ [Lumina Store](https://github.com/taniapanjaitan7-hub/lumina-store) | E-commerce with admin dashboard | React, Vite |
-| 🌿 IoT Hydroponic (team) | My role: web dashboard | Flutter Web |
-| 🥬 Pak Choy Classification (team) | My role: web dashboard | Web, SQLite |
+
+<details>
+<summary>🌿 IoT Hydroponic Monitoring (team project)</summary>
+<br>
+
+A system that monitors and controls hydroponic nutrients using pH, TDS, and water level sensors.
+
+**My role:** real-time Flutter Web dashboard, sensor history logs, and auto/manual mode controls.
+
+</details>
+
+<details>
+<summary>🥬 Pak Choy Age Classification (final project, team of three)</summary>
+<br>
+
+Classifies pak choy into four age classes using MobileNetV2.
+
+**My role:** web dashboard.  
+**Team result:** 96.3% test accuracy and 79.2% in live prototype testing.
+
+</details>
+
+---
 
 <p align="center">⭐ Thank you for visiting my profile!</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f7df3,100:9bc2ff&height=100&section=footer" width="100%" alt="" />
+</p>
