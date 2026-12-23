@@ -3,6 +3,11 @@
 </p>
 
 <h3 align="center">Web Developer (Laravel & ReactJS)</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=4F7DF3&center=true&vCenter=true&width=600&lines=Laravel+%26+PHP+Developer;ReactJS+Developer;Seeking+an+Internship" alt="Laravel, PHP, and ReactJS developer seeking an internship" />
+</p>
+
 <p align="center">Final-year Computer Technology student at Institut Teknologi Del<br>Seeking an internship or entry-level Web Developer role</p>
 
 <p align="center">
@@ -53,8 +58,6 @@ class Tania extends WebDeveloper
 <summary>🌿 IoT Hydroponic Monitoring (team project)</summary>
 <br>
 
-A system that monitors and controls hydroponic nutrients using pH, TDS, and water level sensors.
-
 **My role:** real-time Flutter Web dashboard, sensor history logs, and auto/manual mode controls.
 
 </details>
@@ -63,14 +66,16 @@ A system that monitors and controls hydroponic nutrients using pH, TDS, and wate
 <summary>🥬 Pak Choy Age Classification (final project, team of three)</summary>
 <br>
 
-Classifies pak choy into four age classes using MobileNetV2.
-
 **My role:** web dashboard.  
 **Team result:** 96.3% test accuracy and 79.2% in live prototype testing.
 
 </details>
 
 ---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/taniapanjaitan7-hub/taniapanjaitan7-hub/output/snake.svg" width="100%" alt="Animasi ular kontribusi" />
+</p>
 
 <p align="center">⭐ Thank you for visiting my profile!</p>
 
